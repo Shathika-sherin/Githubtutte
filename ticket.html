@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bus Ticket Booking</title>
+</head>
+<body>
+
+  <h1>SwiftBus Ticket Booking</h1>
+
+  <form id="bookingForm">
+    <fieldset>
+      <legend>Passenger Details</legend>
+
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+    </fieldset>
+fieldset>
+       <legend>Journey Details</legend>
+
+      <label for="from">From:</label><br>
+      <input type="text" id="from" name="from" required><br><br>
+
+      <label for="to">To:</label><br>
+      <input type="text" id="to" name="to" required><br><br>
+
+      <label for="date">Date of Travel:</label><br>
+      <input type="date" id="date" name="date" required><br><br>
+
+      <label for="time">Departure Time:</label><br>
+      <input type="time" id="time" name="time" required><br><br>
+
+      <label for="seat">Seat Preference:</label><br>
+      <select id="seat" name="seat">
+        <option value="window">Window</option>
+        <option value="aisle">Aisle</option>
+        <option value="no">No Preference</option>
+      </select><br><br>
+</fieldset>
+
+    <input type="submit" value="Book Ticket">
+  </form>
+
+  <script>
+    document.getElementById("bookingForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // Prevent actual form submission
+      alert("Your bus ticket has been successfully booked 🚌");
+    });
+  </script>
+
+</body>
+</html>
+
